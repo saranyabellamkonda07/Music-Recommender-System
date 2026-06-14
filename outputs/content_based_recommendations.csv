@@ -1,0 +1,25 @@
+Rank,Song,Artist,Similarity Score,Query
+1,Living In Chicago,Bee Gees,0.5659,Waterloo — ABBA
+2,Down Home,Bob Seger,0.3183,Waterloo — ABBA
+3,Jesus Left Chicago,Phish,0.3007,Waterloo — ABBA
+4,Nowadays - Roxie And Velma,Chicago,0.2357,Waterloo — ABBA
+5,Prima Donna,Uriah Heep,0.1948,Waterloo — ABBA
+6,Mississippi,Chris Rea,0.1802,Waterloo — ABBA
+7,In The Ghetto,Nick Cave,0.1595,Waterloo — ABBA
+8,John Prine Christmas,John Prine,0.1588,Waterloo — ABBA
+1,Settin' The Woods On Fire,Hank Williams,0.3866,Rolling in the Deep — Adele
+2,Deep,Moody Blues,0.3393,Rolling in the Deep — Adele
+3,Under Moonshine,Moody Blues,0.3098,Rolling in the Deep — Adele
+4,Deep Elem Blues,Grateful Dead,0.2878,Rolling in the Deep — Adele
+5,Deep And Dark,Scorpions,0.2692,Rolling in the Deep — Adele
+6,Walk In The Woods,America,0.2595,Rolling in the Deep — Adele
+7,Deep,Pearl Jam,0.2285,Rolling in the Deep — Adele
+8,Deep Water,George Strait,0.2269,Rolling in the Deep — Adele
+1,Don't You,Glee,0.4969,I Don't Want to Miss a Thing — Aerosmith
+2,Animal Crackers,Aerosmith,0.4496,I Don't Want to Miss a Thing — Aerosmith
+3,I Just Wanna Make Love To You,Grateful Dead,0.4431,I Don't Want to Miss a Thing — Aerosmith
+4,Don't Want You Back,Backstreet Boys,0.4363,I Don't Want to Miss a Thing — Aerosmith
+5,Baby No More,Cheap Trick,0.4252,I Don't Want to Miss a Thing — Aerosmith
+6,Witness,Cyndi Lauper,0.4167,I Don't Want to Miss a Thing — Aerosmith
+7,Stay The Night,Mariah Carey,0.4107,I Don't Want to Miss a Thing — Aerosmith
+8,I Miss My Baby,Cyndi Lauper,0.405,I Don't Want to Miss a Thing — Aerosmith

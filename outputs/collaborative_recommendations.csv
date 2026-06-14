@@ -1,0 +1,25 @@
+Rank,Song,Artist,Similarity (cosine),Query
+1,25 Minutes To Go,Pearl Jam,0.338,All Your Love
+2,A Fool No More,Fleetwood Mac,0.3258,All Your Love
+3,2000 Light Years Away,Green Day,0.3148,All Your Love
+4,Bad Blood,Uriah Heep,0.3042,All Your Love
+5,4 Minus 3 Equals Zero,George Strait,0.3026,All Your Love
+6,A Few Ole Country Boys,Randy Travis,0.302,All Your Love
+7,Apple Bush,Alice Cooper,0.2957,All Your Love
+8,"Answer Me, My Love",Joni Mitchell,0.2951,All Your Love
+1,Adventures Of Linda Bohannon,Tom T. Hall,0.3073,A Little Bit More
+2,Apple Bush,Alice Cooper,0.3041,A Little Bit More
+3,A Town Called Jubilee,Elton John,0.2942,A Little Bit More
+4,All You Need Is Me,Morrissey,0.2915,A Little Bit More
+5,Anytime You Want Me,Who,0.2895,A Little Bit More
+6,Axilla,Phish,0.2827,A Little Bit More
+7,A Beautiful Story,Cher,0.2812,A Little Bit More
+8,A Sheltered Life,Lou Reed,0.2783,A Little Bit More
+1,25 Miles,Michael Jackson,0.3087,Calling All Angels
+2,Ain't No Cure For Love (Crush Demo),Bon Jovi,0.3048,Calling All Angels
+3,All I See,Kylie Minogue,0.3036,Calling All Angels
+4,Anya,Deep Purple,0.2922,Calling All Angels
+5,3 Legs,Paul McCartney,0.2891,Calling All Angels
+6,10w40,Hillsong United,0.286,Calling All Angels
+7,A Touch Of Evil,Judas Priest,0.2799,Calling All Angels
+8,A House Is Not A Home,Glee,0.2789,Calling All Angels

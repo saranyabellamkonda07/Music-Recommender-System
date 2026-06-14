@@ -1,0 +1,17 @@
+Rank,Song,Artist,Content Score,Collab Score,Hybrid Score,Query
+1,Living In Chicago,Bee Gees,0.5659,0.0,0.3395,Waterloo
+2,A Sheltered Life,Lou Reed,0.1351,0.2754,0.1912,Waterloo
+3,Down Home,Bob Seger,0.3183,0.0,0.191,Waterloo
+4,Jesus Left Chicago,Phish,0.3007,0.0,0.1804,Waterloo
+5,Nowadays - Roxie And Velma,Chicago,0.2357,0.0,0.1414,Waterloo
+6,"Answer Me, My Love",Joni Mitchell,0.0,0.3135,0.1254,Waterloo
+7,Apocalypso,Jimmy Buffett,0.0,0.3003,0.1201,Waterloo
+8,A Hard Risin' Morning Without Breakfast,Chicago,0.0,0.3002,0.1201,Waterloo
+1,Settin' The Woods On Fire,Hank Williams,0.3866,0.0,0.232,Rolling in the Deep
+2,Deep,Moody Blues,0.3393,0.0,0.2036,Rolling in the Deep
+3,Under Moonshine,Moody Blues,0.3098,0.0,0.1859,Rolling in the Deep
+4,Deep Elem Blues,Grateful Dead,0.2878,0.0,0.1727,Rolling in the Deep
+5,Deep And Dark,Scorpions,0.2692,0.0,0.1615,Rolling in the Deep
+6,Walk In The Woods,America,0.2595,0.0,0.1557,Rolling in the Deep
+7,Deep,Pearl Jam,0.2285,0.0,0.1371,Rolling in the Deep
+8,Deep Water,George Strait,0.2269,0.0,0.1361,Rolling in the Deep
